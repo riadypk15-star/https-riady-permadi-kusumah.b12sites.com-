@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Riady Permadi Kusumah | Profil & Prestasi</title>
+
+  <meta name="description" content="Website resmi Riady Permadi Kusumah yang menampilkan profil pribadi, prestasi akademik dan non-akademik, serta perjalanan inspiratif." />
+  <meta name="keywords" content="Riady Permadi Kusumah, profil pribadi, prestasi akademik, pencak silat, matematika, perjalanan inspiratif" />
+  <meta name="author" content="Riady Permadi Kusumah" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Riady Permadi Kusumah – Profil & Prestasi" />
+  <meta property="og:description" content="Profil dan perjalanan inspiratif Riady Permadi Kusumah dalam bidang akademik dan non-akademik." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #0d1b2a;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+      background: #fff;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+    h1, h2 {
+      color: #0d1b2a;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Riady Permadi Kusumah</h1>
+  <p>Website Personal • Profil & Prestasi</p>
+</header>
+
+<section>
+  <h2>Profil Pribadi</h2>
+  <p>
+    Riady Permadi Kusumah adalah individu berprestasi yang aktif mengembangkan diri
+    dalam bidang akademik dan non-akademik. Dengan komitmen pada proses dan disiplin,
+    ia terus berupaya meningkatkan kemampuan serta karakter secara berkelanjutan.
+  </p>
+</section>
+
+<section>
+  <h2>Pencapaian Akademik & Non-Akademik</h2>
+  <ul>
+    <li>Medali Perunggu Olimpiade Sains Nasional (OSN)</li>
+    <li>Semifinalis Kompetisi Matematika Nalaria Realistik (KMNR)</li>
+    <li>Juara 2 Pencak Silat Tingkat Sekolah Menengah</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Perjalanan Inspiratif</h2>
+  <p>
+    Perjalanan Riady Permadi Kusumah dibentuk melalui proses belajar yang konsisten
+    serta latihan yang penuh disiplin. Perpaduan antara kemampuan berpikir analitis
+    dan ketangguhan mental menjadi fondasi dalam menghadapi tantangan serta
+    menciptakan pertumbuhan yang berkelanjutan.
+  </p>
+</section>
+
+<section>
+  <h2>Kontak</h2>
+  <p>
+    Email: <strong>emailanda@email.com</strong><br />
+    Lokasi: Indonesia
+  </p>
+</section>
+
+<footer>
+  © 2026 Riady Permadi Kusumah. All rights reserved.
+</footer>
+
+</body>
+</html>
